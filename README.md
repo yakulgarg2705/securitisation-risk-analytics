@@ -1,6 +1,6 @@
 # Auto-Loan Securitisation Risk & Cash-Flow Waterfall Portal (Pool ZAAUTO2024-1)
 
-**Live Interactive Dashboard:**  [Open Streamlit Portal]([PASTE-YOUR-LIVE-URL-HERE])
+**Live Interactive Dashboard:**  [Open Streamlit Portal]( https://securitisation-risk-analytics.streamlit.app/ )
 
 An end-to-end credit risk, IFRS 9 Expected Credit Loss (ECL), and structured finance cash-flow waterfall analytics platform built on a 500-loan Indian auto-loan securitisation pool (Rs 31.78 Cr current balance). The project transforms raw servicer extracts into an 8-table Star Schema, audits 12 months of sequential tranche payments with zero-paisa reconciliation, and provides a live stress-testing portal for institutional investors.
 
